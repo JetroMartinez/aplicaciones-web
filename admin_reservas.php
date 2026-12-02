@@ -11,6 +11,7 @@ $reservas = mysqli_fetch_all($resultado, MYSQLI_ASSOC);
 mysqli_close($conn);
 
 $titulo = 'Admin · Reservas';
+$css = 'css/admin_reservas.css';
 include 'header.php';
 ?>
 

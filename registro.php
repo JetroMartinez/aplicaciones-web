@@ -66,6 +66,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $titulo = 'Crear cuenta';
+$css = 'css/registro.css';
 include 'header.php';
 ?>
 

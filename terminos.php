@@ -1,5 +1,6 @@
 <?php
 $titulo = 'Términos y condiciones';
+$css = 'css/terminos.css';
 include 'header.php';
 ?>
 

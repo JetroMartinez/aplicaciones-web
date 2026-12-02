@@ -1,13 +1,23 @@
 body{
-	background: #EEE;
+    background:#EEE
 }
 
 .principal{
-	background: #FFF;
-	border: 1px solid #CCC;
-	margin: 10px auto;
-	padding: 10px;
-	border-radius: 10px;
-	box-shadow: 5px 5px 10px #CCC;
+    background:#FFF;
+    border:1px solid #CCC;
+    margin:10px auto;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:5px 5px 10px #CCC;
 
+    .marco-foto{
+        aspect-ratio:4 / 3;
+        background:#000
+    }
+
+    .marco-foto img{
+        width:100%;
+        height:100%;
+        object-fit:contain
+    }
 }

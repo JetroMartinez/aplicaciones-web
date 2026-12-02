@@ -1,5 +1,6 @@
 <?php
 $titulo = 'Contáctanos';
+$css = 'css/contacto.css';
 
 // Valores por defecto
 $nombre  = '';

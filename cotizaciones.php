@@ -1,5 +1,6 @@
 <?php
 $titulo = 'Cotizaciones';
+$css = 'css/cotizaciones.css';
 
 // Única fuente de los precios del sitio
 $paquetes = [

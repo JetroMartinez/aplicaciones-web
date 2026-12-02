@@ -63,6 +63,7 @@ $testimonios = mysqli_fetch_all($resultado, MYSQLI_ASSOC);
 mysqli_close($conn);
 
 $titulo = 'Comunidad';
+$css = 'css/comunidad.css';
 include 'header.php';
 ?>
 

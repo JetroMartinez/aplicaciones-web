@@ -11,7 +11,7 @@ $titulo = $titulo ?? 'Estudio Fotográfico';
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= $titulo ?> | Estudio Fotográfico</title>
     <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="micss.css" rel="stylesheet">
+    <link href="<?= htmlspecialchars($css ?? 'css/index.css') ?>" rel="stylesheet">
 </head>
 <body>
 

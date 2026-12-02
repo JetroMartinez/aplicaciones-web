@@ -50,6 +50,7 @@ $pendientes = mysqli_fetch_all($resultado, MYSQLI_ASSOC);
 mysqli_close($conn);
 
 $titulo = 'Admin · Testimonios';
+$css = 'css/admin_testimonios.css';
 include 'header.php';
 ?>
 

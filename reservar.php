@@ -2,6 +2,7 @@
 include 'conexion.php';
 
 $titulo = 'Reservar';
+$css = 'css/reservar.css';
 $paquetes = ['Básico', 'Premium', 'Boda', 'XV años', 'Corporativo'];
 
 // Valores por defecto
